@@ -105,8 +105,8 @@ See the [GitHub Issues](../../issues) and [Project Board](../../projects) for cu
 
 ## Contributors
 
-- **Maryam** — Control algorithms, MPC, local planning
-- **[Husband's name]** — Navigation, localization, infrastructure
+- **SANAM** — Control algorithms, MPC, local planning
+- **AKO** — Navigation, localization, infrastructure
 
 ## License
 
